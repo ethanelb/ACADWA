@@ -1807,3 +1807,18 @@ body.menu-open .mobile-nav {
 .detail-footer { background:#1f1f1f; color:white; display:flex; justify-content:space-between; gap:20px; padding:25px max(5vw,20px); flex-wrap:wrap; font-size:14px; }
 .detail-page a:focus-visible,.dgaic-wordmark:focus-visible { outline:2px solid #9d1019; outline-offset:4px; }
 @media(max-width:900px){.detail-site-header{display:block}.detail-nav{margin-top:12px;gap:12px 18px}.detail-hero{padding-top:36px;padding-bottom:36px}.detail-hero-inner{grid-template-columns:1fr;gap:25px}.detail-art{min-height:200px;order:-1}.detail-art svg{width:120px;height:120px}.detail-focus-grid{grid-template-columns:1fr}.detail-buyer,.acadwa-partner{align-items:flex-start;flex-direction:column;padding:20px}.detail-content{padding-top:36px;padding-bottom:36px}}
+
+/* ACADWA leadership and centralized customer inquiries */
+.acadwa-leadership { padding: 72px 0; background: #faf8f3; border-top: 1px solid #efe9de; }
+.acadwa-leadership-inner { display: grid; grid-template-columns: minmax(210px, 340px) minmax(0, 1fr); align-items: center; gap: clamp(32px, 6vw, 82px); }
+.acadwa-leadership-photo { width: 100%; height: auto; aspect-ratio: 1 / 1; object-fit: cover; border-radius: 14px; box-shadow: 0 12px 30px rgba(35,25,10,.12); }
+.acadwa-leadership-copy .section-title { margin: 0 0 8px; }
+.acadwa-leadership-role { font-weight: 600; letter-spacing: .035em; color: #9d1019; margin-bottom: 16px; }
+.acadwa-leadership-copy > p:not(.section-label):not(.acadwa-leadership-role) { color: #555; line-height: 1.75; margin: 0 0 14px; max-width: 780px; }
+.acadwa-leadership-link { display: inline-block; color: #9d1019; font-weight: 650; margin-top: 8px; text-decoration: underline; text-underline-offset: 4px; }
+.acadwa-inquiry-note { margin-top: 7px; color: var(--text-muted); font-size: 13px; line-height: 1.55; }
+.acadwa-inquiry-button { background: #9d1019; color: #fff; border-color: #9d1019; flex-wrap: wrap; }
+.acadwa-inquiry-button:hover { background: #7f0d14; border-color: #7f0d14; color: #fff; }
+.footer-contact-row a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
+@media (min-width: 901px) { .nav-links { gap: clamp(14px, 2.1vw, 32px); } }
+@media (max-width: 900px) { .acadwa-leadership { padding: 44px 0; } .acadwa-leadership-inner { grid-template-columns: 1fr; gap: 26px; } .acadwa-leadership-photo { max-width: 340px; } }
