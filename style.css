@@ -1822,3 +1822,12 @@ body.menu-open .mobile-nav {
 .footer-contact-row a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
 @media (min-width: 901px) { .nav-links { gap: clamp(14px, 2.1vw, 32px); } }
 @media (max-width: 900px) { .acadwa-leadership { padding: 44px 0; } .acadwa-leadership-inner { grid-template-columns: 1fr; gap: 26px; } .acadwa-leadership-photo { max-width: 340px; } }
+
+/* Scoped certification wording; remains readable at mobile widths. */
+.kosher-certification { color: inherit; font-size: 0.95rem; line-height: 1.5; max-width: 32rem; margin: 0 1rem 0 0; }
+
+/* Two confirmed pilot product formats; maintain legibility on small screens. */
+.pasta-formats-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.illustrative-caption { position: absolute; bottom: 0; left: 0; right: 0; padding: 10px 14px; color: #fff; background: rgba(0,0,0,.72); font-size: 12px; line-height: 1.4; }
+.flour-img-cell { position: relative; }
+@media (max-width: 600px) { .about-fact { gap: 12px; } .about-fact-value { font-size: 16px; text-align: right; } .kosher-certification { margin: 0; } }
