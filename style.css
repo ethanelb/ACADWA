@@ -161,7 +161,7 @@ nav {
 .hero-image {
   width: 100%;
   height: 460px;
-  background-image: url('assets/hero.jpg');
+  background-image: none;
   background-size: cover;
   background-position: center center;
   background-repeat: no-repeat;
@@ -1831,3 +1831,49 @@ body.menu-open .mobile-nav {
 .illustrative-caption { position: absolute; bottom: 0; left: 0; right: 0; padding: 10px 14px; color: #fff; background: rgba(0,0,0,.72); font-size: 12px; line-height: 1.4; }
 .flour-img-cell { position: relative; }
 @media (max-width: 600px) { .about-fact { gap: 12px; } .about-fact-value { font-size: 16px; text-align: right; } .kosher-certification { margin: 0; } }
+
+/* Verified-format brand illustrations, never a claim about final packaging. */
+.hero-image.brand-hero-art { background: radial-gradient(ellipse at 50% 15%,#fff 0%,#fffdf6 46%,#f0e4c7 100%); display:flex; flex-direction:column; align-items:center; justify-content:center; gap:22px; padding:24px; }
+.brand-hero-logo { width: min(48%,275px); height:auto; object-fit:contain; mix-blend-mode:multiply; }
+.brand-format-row { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:18px; width:min(100%,330px); }
+.brand-format { min-width:0; display:flex; flex-direction:column; align-items:center; gap:5px; padding:7px; color:#28422b; font-size:13px; font-weight:600; text-align:center; }
+.pasta-format-icon { width:100%; max-width:100px; height:auto; display:block; }
+.brand-art-caption { font-size:11px; font-weight:500; color:#6b695e; text-align:center; line-height:1.4; letter-spacing:.04em; }
+.pf-illustration { display:grid; place-items:center; background:radial-gradient(ellipse at center,#fff9ec 0%,#e8d4a8 100%); }
+.pf-illustration .pasta-format-icon { width:42%; max-width:185px; transform:translateY(-8px); }
+.pasta-brand-panel { border:1px solid #e8e0d0; border-radius:10px; background:#faf7ed; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:12px; padding:20px; }
+.products-img-wrap .pasta-brand-panel img { width:min(62%,210px); height:auto; object-fit:contain; mix-blend-mode:multiply; }
+.products-img-wrap { max-height:none; }
+/* Narrow-screen overflow guard and intrinsically shrinkable layout children. */
+html,body { max-width:100%; }
+body { overflow-x:clip; }
+main { min-width:0; max-width:100%; overflow-x:clip; }
+img,video,svg { max-width:100%; }
+.hero-left,.hero-image-wrap,.products-left,.products-img-wrap,.about-row-text,.flour-content-col,.flour-cards-col,.contact-left-meta,.contact-left-title,.persona-info,.detail-hero-copy,.detail-focus,.acadwa-partner>div { min-width:0; }
+@media(max-width:900px) {
+  html,body { overflow-x:hidden; }
+  .hero-image.brand-hero-art { height:auto; min-height:230px; padding:18px; gap:8px; }
+  .brand-hero-logo { width:min(48%,170px); }
+  .brand-format-row { width:min(100%,250px); gap:8px; }
+  .pasta-format-icon { max-width:66px; }
+  .pf-illustration .pasta-format-icon { max-width:100px; }
+  .products-layout,.about-row,.about-row--reverse,.contact-left,.acadwa-leadership-inner,.detail-hero-inner { grid-template-columns:minmax(0,1fr); }
+  .products-reveal-left,.products-reveal-right,.about-row,.about-row--reverse,.pl-inline-list li { transform:translateY(12px); }
+  .products-reveal-left.visible,.products-reveal-right.visible,.about-row.visible,.pl-inline-list li.visible { transform:translateY(0); }
+  .hero-image-wrap { animation:none; }
+  .persona-info,.contact-detail-value,.detail-cta,.footer-contact-row,.product-row-specs { overflow-wrap:anywhere; }
+  .acadwa-partner,.dgaic-wordmark { max-width:100%; }
+  .dgaic-wordmark { flex-shrink:1; white-space:normal; }
+  .flour-pkg-tag { max-width:100%; }
+  .pasta-brand-panel { padding:18px; }
+}
+@media(max-width:400px) {
+ .container { padding-left:16px; padding-right:16px; }
+ .pf-overlay { padding:8px; }
+ .pf-card .pf-name { font-size:18px; }
+ .product-row { grid-template-columns:32px minmax(0,1fr); column-gap:10px; }
+ .contact-persona { padding:12px; gap:10px; }
+ .dgaic-wordmark { padding:5px 0; gap:8px; }
+ .dgaic-monogram { font-size:22px; }
+ .dgaic-name { font-size:10px; }
+}
